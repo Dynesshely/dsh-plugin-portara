@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Development has moved to the [Deepseek-Harness-Plus](https://github.com/Dynesshely/Deepseek-Harness-Plus) monorepo: [`packages/dsh-plugin-portara`](https://github.com/Dynesshely/Deepseek-Harness-Plus/tree/main/packages/dsh-plugin-portara).
+
 <div align="center">
 
 <img src="assets/banner.png" alt="dsh-plugin-portara — show where each reply was actually served, right in the chat stream" width="100%" />
